@@ -181,6 +181,7 @@ If you have any questions, suggestions, or just want to connect, feel free to re
 | [0455-assign-cookies](https://github.com/RonitJariwala/LeetCode/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/RonitJariwala/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/RonitJariwala/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3884-first-matching-character-from-both-ends](https://github.com/RonitJariwala/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
@@ -296,6 +297,7 @@ If you have any questions, suggestions, or just want to connect, feel free to re
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/RonitJariwala/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/RonitJariwala/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/RonitJariwala/LeetCode/tree/master/1903-largest-odd-number-in-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/RonitJariwala/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Tree
 |  |
 | ------- |
