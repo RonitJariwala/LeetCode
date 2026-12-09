@@ -156,6 +156,7 @@ If you have any questions, suggestions, or just want to connect, feel free to re
 | [1901-find-a-peak-element-ii](https://github.com/RonitJariwala/LeetCode/tree/master/1901-find-a-peak-element-ii) |
 | [2104-sum-of-subarray-ranges](https://github.com/RonitJariwala/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/RonitJariwala/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2301-match-substring-after-replacement](https://github.com/RonitJariwala/LeetCode/tree/master/2301-match-substring-after-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -297,6 +298,7 @@ If you have any questions, suggestions, or just want to connect, feel free to re
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/RonitJariwala/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/RonitJariwala/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/RonitJariwala/LeetCode/tree/master/1903-largest-odd-number-in-string) |
+| [2301-match-substring-after-replacement](https://github.com/RonitJariwala/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3884-first-matching-character-from-both-ends](https://github.com/RonitJariwala/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Tree
 |  |
@@ -428,6 +430,7 @@ If you have any questions, suggestions, or just want to connect, feel free to re
 | [1248-count-number-of-nice-subarrays](https://github.com/RonitJariwala/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/RonitJariwala/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/RonitJariwala/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2301-match-substring-after-replacement](https://github.com/RonitJariwala/LeetCode/tree/master/2301-match-substring-after-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -600,6 +603,7 @@ If you have any questions, suggestions, or just want to connect, feel free to re
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/RonitJariwala/LeetCode/tree/master/0796-rotate-string) |
+| [2301-match-substring-after-replacement](https://github.com/RonitJariwala/LeetCode/tree/master/2301-match-substring-after-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
