@@ -695,4 +695,8 @@ If you have any questions, suggestions, or just want to connect, feel free to re
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/RonitJariwala/LeetCode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/RonitJariwala/LeetCode/tree/master/0543-diameter-of-binary-tree) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/RonitJariwala/LeetCode/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
