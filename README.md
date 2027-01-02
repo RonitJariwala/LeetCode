@@ -479,6 +479,7 @@ If you have any questions, suggestions, or just want to connect, feel free to re
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/RonitJariwala/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/RonitJariwala/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/RonitJariwala/LeetCode/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/RonitJariwala/LeetCode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0148-sort-list](https://github.com/RonitJariwala/LeetCode/tree/master/0148-sort-list) |
@@ -595,6 +596,7 @@ If you have any questions, suggestions, or just want to connect, feel free to re
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/RonitJariwala/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/RonitJariwala/LeetCode/tree/master/0148-sort-list) |
 | [0493-reverse-pairs](https://github.com/RonitJariwala/LeetCode/tree/master/0493-reverse-pairs) |
 ## Ordered Set
@@ -613,6 +615,7 @@ If you have any questions, suggestions, or just want to connect, feel free to re
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/RonitJariwala/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0239-sliding-window-maximum](https://github.com/RonitJariwala/LeetCode/tree/master/0239-sliding-window-maximum) |
 | [0295-find-median-from-data-stream](https://github.com/RonitJariwala/LeetCode/tree/master/0295-find-median-from-data-stream) |
 | [0355-design-twitter](https://github.com/RonitJariwala/LeetCode/tree/master/0355-design-twitter) |
@@ -628,6 +631,7 @@ If you have any questions, suggestions, or just want to connect, feel free to re
 | ------- |
 | [0002-add-two-numbers](https://github.com/RonitJariwala/LeetCode/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/RonitJariwala/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0023-merge-k-sorted-lists](https://github.com/RonitJariwala/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/RonitJariwala/LeetCode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/RonitJariwala/LeetCode/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/RonitJariwala/LeetCode/tree/master/0141-linked-list-cycle) |
@@ -713,4 +717,8 @@ If you have any questions, suggestions, or just want to connect, feel free to re
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/RonitJariwala/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/RonitJariwala/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
